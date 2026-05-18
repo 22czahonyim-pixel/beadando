@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <title>Mini Webshop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Mini Webshop</h1>
+  <nav>
+    <ul id="menu">
+      <li onclick="loadHome()">Főoldal</li>
+      <li onclick="loadCategory('electronics')">Elektronika</li>
+      <li onclick="loadCategory('jewelery')">Ékszer</li>
+      <li onclick="loadCategory('men clothing')">Férfi ruha</li>
+      <li onclick="loadCategory('women clothing')">Női ruha</li>
+    </ul>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Keresés...">
+      <button onclick="searchProducts()">Keresés</button>
+    </div>
+  </nav>
+</header>
+
+<main id="content">
+  <div class="home">
+    <h2>Üdv a webshopban!</h2>
+    <p>Válassz kategóriát a menüből.</p>
+  </div>
+</main>
+
+<footer>
+  <p>Készítette: Záhonyi Máté | © Minden jog fenntartva</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
